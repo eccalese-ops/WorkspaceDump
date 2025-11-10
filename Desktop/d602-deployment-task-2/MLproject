@@ -1,0 +1,22 @@
+name: flight_delay_pipeline
+
+conda_env: pipeline_env.yaml
+
+entry_points:
+  import_data:
+    parameters:
+      input_path: {type: str, default: "flights.csv"}
+      output_path: {type: str, default: "raw_data.csv"}
+    command: "python import_data.py {input_path} {output_path}"
+
+  clean_data:
+    parameters:
+      input_path: {type: str, default: "raw_data.csv"}
+      output_path: {type: str, default: "cleaned_data.csv"}
+    command: "python clean_data.py {input_path} {output_path}"
+
+  train_model:
+    parameters:
+      data_path: {type: str, default: "cleaned_data.csv"}
+      num_alpha_increments: {type: int, default: 5}
+    command: "python poly_regressor_Python_1.0.0.py {data_path} {num_alpha_increments}"

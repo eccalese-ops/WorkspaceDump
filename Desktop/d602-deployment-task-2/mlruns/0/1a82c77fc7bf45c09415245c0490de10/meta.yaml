@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Elena/OneDrive%20-%20Western%20Governors%20University/7.%20Deployment/d602-deployment-task-2/mlruns/0/1a82c77fc7bf45c09415245c0490de10/artifacts
+end_time: 1762813191749
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1a82c77fc7bf45c09415245c0490de10
+run_name: bouncy-crab-9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762813186528
+status: 4
+tags: []
+user_id: Elena

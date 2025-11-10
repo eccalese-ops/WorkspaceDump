@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Elena/OneDrive%20-%20Western%20Governors%20University/7.%20Deployment/d602-deployment-task-2/mlruns/0/279c0b3ff36b4655a1bf1a603cfcd1b5/artifacts
+end_time: 1762815537583
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 279c0b3ff36b4655a1bf1a603cfcd1b5
+run_name: classy-sponge-456
+run_uuid: 279c0b3ff36b4655a1bf1a603cfcd1b5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762815535562
+status: 3
+tags: []
+user_id: Elena

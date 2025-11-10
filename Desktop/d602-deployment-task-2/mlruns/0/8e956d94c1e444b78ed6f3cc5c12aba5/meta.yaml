@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Elena/OneDrive%20-%20Western%20Governors%20University/7.%20Deployment/d602-deployment-task-2/mlruns/0/8e956d94c1e444b78ed6f3cc5c12aba5/artifacts
+end_time: 1762813584139
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8e956d94c1e444b78ed6f3cc5c12aba5
+run_name: smiling-bird-645
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762813500546
+status: 4
+tags: []
+user_id: Elena

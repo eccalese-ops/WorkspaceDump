@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Elena/OneDrive%20-%20Western%20Governors%20University/7.%20Deployment/d602-deployment-task-2/mlruns/0/a1df1689ace7436eb57087d6faff54ec/artifacts
+end_time: 1762814052419
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a1df1689ace7436eb57087d6faff54ec
+run_name: learned-slug-916
+run_uuid: a1df1689ace7436eb57087d6faff54ec
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762814050284
+status: 3
+tags: []
+user_id: Elena
